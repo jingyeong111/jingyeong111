@@ -4,7 +4,7 @@
 
 ### About
 - 📚 회계 공부 중 — 복식부기·재무제표의 흐름을 직접 이해하고 정리합니다
-- 🐍 회계 처리 사이클을 Python으로 구현하며 포트폴리오를 쌓고 있습니다
+- 🐍 회계 처리 사이클을 Python · MySQL로 구현하며 포트폴리오를 쌓고 있습니다
 
 ### Featured Project
 - 📊 [python-erp-accounting-study1](https://github.com/jingyeong111/python-erp-accounting-study1)
@@ -13,6 +13,7 @@
 ### Tech Stack
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -25,6 +26,8 @@
 
 ### Tools
 <p>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
